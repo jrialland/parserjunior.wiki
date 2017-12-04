@@ -1,3 +1,5 @@
+![Logo](https://github.com/jrialland/parserjunior/raw/master/src/junior.png)
+
 Welcome to the parserJunior wiki!
 
 parserJunior a lexer/parser library for java, using an approach for creating an executing grammar that do not involve code generation.
@@ -5,24 +7,23 @@ parserJunior a lexer/parser library for java, using an approach for creating an 
 Lexer
 -----
 
-* [Lexing]
-* [parserJunior Lexer algorithm]
-* [Lexer Caveats]
-* [Standalone use]
+* [[Lexing|Lexing]]
+* [[parserJunior Lexer algorithm]]
+* [[Lexer Caveats]]
+* [[Standalone use]]
 
 Grammar definitions
 -----
-* [Parsing - principles & algorithm]
-* [How to define a Grammar]
-* [inline rules]
-* [Parser Caveats : grammar conflicts]
+* [[Parsing - principles & algorithm]]
+* [[How to define a Grammar]]
+* [[inline rules]]
+* [[Parser Caveats : grammar conflicts]]
 
 Using the parser
-* [Abstract syntax trees]
-* [Visitor annotations, and the VisitorHelper class]
+* [[Abstract syntax trees]]
+* [[Visitor annotations, and the VisitorHelper class]]
 
 Grammar examples
 -----
-* [FourOps]
-* [ANSI C Grammar]
-
+* [[FourOps]]
+* [[ANSI C Grammar]]
