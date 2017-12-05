@@ -2,7 +2,7 @@
 
 Welcome to the parserJunior wiki!
 
-parserJunior a lexer/parser library for java, using an approach for creating an executing grammar that do not involve code generation.
+parserJunior a lexer/parser library for java, using an approach for creating and executing grammars that do not involve code generation.
 
 Lexer
 -----
